@@ -3,7 +3,7 @@
 
 package:
   name: r-parsnip
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 860a402cc830b1e582b18b416102970cff818e5942803e897d076cd84deae569
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
